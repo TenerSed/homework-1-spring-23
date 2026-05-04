@@ -9,9 +9,9 @@
   "author": "Vincent Palmerio",
   "license": "ISC",
   "dependencies": {
-    "hardhat": "^2.19.4"
+    "hardhat": "^3.4.4"
   },
   "devDependencies": {
-    "@nomicfoundation/hardhat-toolbox": "^4.0.0"
+    "@nomicfoundation/hardhat-toolbox": "^7.0.0"
   }
 }
